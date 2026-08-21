@@ -1,0 +1,6 @@
+{
+  "versionCode": 6,
+  "versionName": "0.3.3",
+  "releaseUrl": "https://github.com/nickdacuite/Bookworm-releases/releases/latest",
+  "notes": "Better search: results now arrive with full details (ISBNs, publishers, page counts) even when Google Books is rate-limiting, fallback searches are much faster, and a real network failure shows an error instead of an empty \"No results\" list. In-app update checks now work (they look here, in the public Bookworm-releases repo)."
+}
