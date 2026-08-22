@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.4",
+  "versionCode": 8,
+  "versionName": "0.3.5",
   "releaseUrl": "https://github.com/nickdacuite/Bookworm-releases/releases/latest",
-  "notes": "New: share your wishlist to WhatsApp, text message or any app from the Wishlist screen. Fixes search and barcode lookups that got worse in v0.3.3: Google Books is retried on every request instead of being skipped for a minute after a throttle, Open Library requests now identify the app, typing no longer fires overlapping searches, and if both sources fail the error names what each one said."
+  "notes": "Fixes secure connections to Open Library and the update server on older Android versions, adds Settings > Test book services to show exactly which service is failing and why, makes update-check errors state their reason, and checks for updates automatically on launch. Includes v0.3.4's wishlist sharing and search fixes."
 }
