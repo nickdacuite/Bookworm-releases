@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.5",
+  "versionCode": 9,
+  "versionName": "0.3.6",
   "releaseUrl": "https://github.com/nickdacuite/Bookworm-releases/releases/latest",
-  "notes": "Fixes secure connections to Open Library and the update server on older Android versions, adds Settings > Test book services to show exactly which service is failing and why, makes update-check errors state their reason, and checks for updates automatically on launch. Includes v0.3.4's wishlist sharing and search fixes."
+  "notes": "New: paste a free Google Books API key in Settings to stop Google's HTTP 429 rate limiting on mobile data (instructions in Settings). Test book services results can now be copied, and search error text is selectable."
 }
