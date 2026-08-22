@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.3",
+  "versionCode": 7,
+  "versionName": "0.3.4",
   "releaseUrl": "https://github.com/nickdacuite/Bookworm-releases/releases/latest",
-  "notes": "Better search: results now arrive with full details (ISBNs, publishers, page counts) even when Google Books is rate-limiting, fallback searches are much faster, and a real network failure shows an error instead of an empty \"No results\" list. In-app update checks now work (they look here, in the public Bookworm-releases repo)."
+  "notes": "New: share your wishlist to WhatsApp, text message or any app from the Wishlist screen. Fixes search and barcode lookups that got worse in v0.3.3: Google Books is retried on every request instead of being skipped for a minute after a throttle, Open Library requests now identify the app, typing no longer fires overlapping searches, and if both sources fail the error names what each one said."
 }
