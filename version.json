@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.3.6",
+  "versionCode": 10,
+  "versionName": "0.3.7",
   "releaseUrl": "https://github.com/nickdacuite/Bookworm-releases/releases/latest",
-  "notes": "New: paste a free Google Books API key in Settings to stop Google's HTTP 429 rate limiting on mobile data (instructions in Settings). Test book services results can now be copied, and search error text is selectable."
+  "notes": "The real search fix: API responses are now parsed by generated code instead of reflection, which the release build's shrinker was breaking (\"This callable does not support a default call\"). Search, barcode lookup and the update check all work again. Test book services now checks the full parsing path. Searches fire 700 ms after typing stops, or on the keyboard's Search button."
 }
